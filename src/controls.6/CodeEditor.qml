@@ -551,7 +551,7 @@ Page
             Loader
             {
                 id: _spellingMenuLoader
-                active: documentMenu.spellingMenuVisible
+                active: _menu.spellingMenuVisible
                 asynchronous: false
 
                 sourceComponent: Menu
@@ -562,8 +562,8 @@ Page
                     Instantiator
                     {
                         id: _suggestions
-                        active: !control.body.readOnly && documentMenu.spellcheckhighlighter !== null && documentMenu.spellcheckhighlighter.active && documentMenu.spellcheckhighlighter.wordIsMisspelled
-                        model: documentMenu.suggestions
+                        active: !control.body.readOnly && _menu.spellcheckhighlighter !== null && _menu.spellcheckhighlighter.active && _menu.spellcheckhighlighter.wordIsMisspelled
+                        model: _menu.suggestions
                         delegate: MenuItem
                         {
                             text: modelData
@@ -587,25 +587,25 @@ Page
 
                     MenuSeparator
                     {
-                        enabled: !control.body.readOnly && ((documentMenu.spellcheckhighlighter !== null && documentMenu.spellcheckhighlighter.active && documentMenu.spellcheckhighlighter.wordIsMisspelled) || (documentMenu.spellcheckhighlighterLoader && documentMenu.spellcheckhighlighterLoader.activable))
+                        enabled: !control.body.readOnly && ((_menu.spellcheckhighlighter !== null && _menu.spellcheckhighlighter.active && _menu.spellcheckhighlighter.wordIsMisspelled) || (_menu.spellcheckhighlighterLoader && _menu.spellcheckhighlighterLoader.activable))
                     }
 
                     MenuItem
                     {
-                        enabled: !control.body.readOnly && documentMenu.spellcheckhighlighter !== null && documentMenu.spellcheckhighlighter.active && documentMenu.spellcheckhighlighter.wordIsMisspelled && documentMenu.suggestions.length === 0
+                        enabled: !control.body.readOnly && _menu.spellcheckhighlighter !== null && _menu.spellcheckhighlighter.active && _menu.spellcheckhighlighter.wordIsMisspelled && _menu.suggestions.length === 0
                         action: Action
                         {
-                            text: documentMenu.spellcheckhighlighter ? i18n("No suggestions for \"%1\"").arg(documentMenu.spellcheckhighlighter.wordUnderMouse) : ''
+                            text: _menu.spellcheckhighlighter ? i18n("No suggestions for \"%1\"").arg(_menu.spellcheckhighlighter.wordUnderMouse) : ''
                             enabled: false
                         }
                     }
 
                     MenuItem
                     {
-                        enabled: !control.body.readOnly && documentMenu.spellcheckhighlighter !== null && documentMenu.spellcheckhighlighter.active && documentMenu.spellcheckhighlighter.wordIsMisspelled
+                        enabled: !control.body.readOnly && _menu.spellcheckhighlighter !== null && _menu.spellcheckhighlighter.active && _menu.spellcheckhighlighter.wordIsMisspelled
                         action: Action
                         {
-                            text: documentMenu.spellcheckhighlighter ? i18n("Add \"%1\" to dictionary").arg(documentMenu.spellcheckhighlighter.wordUnderMouse) : ''
+                            text: _menu.spellcheckhighlighter ? i18n("Add \"%1\" to dictionary").arg(_menu.spellcheckhighlighter.wordUnderMouse) : ''
                             onTriggered:
                             {
                                 documentMenu.deselectWhenMenuClosed = false;
@@ -616,7 +616,7 @@ Page
 
                     MenuItem
                     {
-                        enabled: !control.body.readOnly && documentMenu.spellcheckhighlighter !== null && documentMenu.spellcheckhighlighter.active && documentMenu.spellcheckhighlighter.wordIsMisspelled
+                        enabled: !control.body.readOnly && _menu.spellcheckhighlighter !== null && _menu.spellcheckhighlighter.active && _menu.spellcheckhighlighter.wordIsMisspelled
                         action: Action
                         {
                             text: i18n("Ignore")
@@ -630,9 +630,9 @@ Page
 
                     MenuItem
                     {
-                        enabled: !control.body.readOnly && documentMenu.spellcheckhighlighterLoader && documentMenu.spellcheckhighlighterLoader.activable
+                        enabled: !control.body.readOnly && _menu.spellcheckhighlighterLoader && _menu.spellcheckhighlighterLoader.activable
                         checkable: true
-                        checked: documentMenu.spellcheckhighlighter ? documentMenu.spellcheckhighlighter.active : false
+                        checked: _menu.spellcheckhighlighter ? _menu.spellcheckhighlighter.active : false
                         text: i18n("Enable Spellchecker")
                         onCheckedChanged:
                         {
