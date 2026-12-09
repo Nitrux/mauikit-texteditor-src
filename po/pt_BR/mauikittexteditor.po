@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: mauikit-texteditor\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/mauikit-texteditor-src/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2025-08-27 08:19-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@gmail.com>\n"
@@ -17,209 +17,175 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: TolkTolk\n"
 
-#: src/code/documenthandler.cpp:166
-#, kde-format
-msgid "File changed externally"
-msgstr "Arquivo modificado externamente"
+#: src/controls.6/CodeEditor.qml:608
+msgid "Add \"%1\" to dictionary"
+msgstr "Adicionar \"%1\" ao dicionário"
 
-#: src/code/documenthandler.cpp:166
-#, kde-format
-msgid "You can reload the file or save your changes now"
-msgstr "Você pode recarregar o arquivo ou salvar as alterações agora"
-
-#: src/code/documenthandler.cpp:177
-#, kde-format
-msgid "Reload"
-msgstr "Recarregar"
-
-#: src/code/documenthandler.cpp:177
-#, kde-format
+#: src/code/documenthandler.cpp:176
 msgid "Auto Reload"
 msgstr "Recarregar automaticamente"
 
-#: src/code/documenthandler.cpp:177 src/code/documenthandler.cpp:185
-#: src/controls.6/TextEditor.qml:496
-#, kde-format
-msgid "Ignore"
-msgstr "Ignorar"
-
-#: src/code/documenthandler.cpp:183
-#, kde-format
-msgid "File can not be saved"
-msgstr "O arquivo não pôde ser salvo"
-
-#: src/code/documenthandler.cpp:191
-#, kde-format
-msgid "Your file was removed"
-msgstr "Seu arquivo foi removido"
-
-#: src/code/documenthandler.cpp:191
-#, kde-format
-msgid ""
-"This file does not longer exist in your local storage, however you can save "
-"it again"
-msgstr ""
-"Este arquivo não existe mais no seu armazenamento local, mas você pode salvá-"
-"lo novamente"
-
-#: src/code/documenthandler.cpp:197
-#, kde-format
-msgid "Save"
-msgstr "Salvar"
+#: src/controls.6/CodeEditor.qml:1237 src/controls.6/SimpleTextEditor.qml:340
+msgid "Body"
+msgstr "Conteúdo"
 
 #: src/code/documenthandler.cpp:791
-#, kde-format
-msgid "Cannot save: "
-msgstr "Não foi possível salvar:"
-
-#: src/code/documenthandler.cpp:792
-#, kde-format
 msgid "Cannot save file "
 msgstr "Não foi possível salvar o arquivo "
 
-#: src/code/moduleinfo.cpp:18
-#, kde-format
-msgid "Text editor controls."
-msgstr "Controles do editor de texto."
+#: src/code/documenthandler.cpp:790
+msgid "Cannot save: "
+msgstr "Não foi possível salvar:"
+
+#: src/controls.6/CodeEditor.qml:715 src/controls.6/SimpleTextEditor.qml:130
+msgid "Case Sensitive"
+msgstr "Diferenciar maiúsculas de minúsculas"
+
+#: src/controls.6/ColorSchemesPage.qml:79
+msgid "Color"
+msgstr "Cor"
 
 #: src/controls.6/ColorSchemesPage.qml:53
 #: src/controls.6/ColorSchemesPage.qml:74
-#, kde-format
 msgid "Colors"
 msgstr "Cores"
 
 #: src/controls.6/ColorSchemesPage.qml:75
-#, kde-format
 msgid ""
 "Configure the style of the syntax highlighting. This configuration in not "
 "applied for rich text formats."
 msgstr ""
-"Configura o estilo do destaque de sintaxe. Esta configuração não se aplica a "
-"formatos rich text."
+"Configura o estilo do destaque de sintaxe. Esta configuração não se aplica a"
+" formatos rich text."
 
-#: src/controls.6/ColorSchemesPage.qml:79
-#, kde-format
-msgid "Color"
-msgstr "Cor"
-
-#: src/controls.6/ColorSchemesPage.qml:80
-#, kde-format
-msgid "Editor background color."
-msgstr "Cor de fundo do editor."
-
-#: src/controls.6/ColorSchemesPage.qml:110
-#, kde-format
-msgid "Theme"
-msgstr "Tema"
-
-#: src/controls.6/ColorSchemesPage.qml:111
-#, kde-format
-msgid "Editor color scheme style."
-msgstr "Estilo do esquema de cor do editor."
-
-#: src/controls.6/TextEditor.qml:271
-#, kde-format
-msgid "Undo"
-msgstr "Desfazer"
-
-#: src/controls.6/TextEditor.qml:284
-#, kde-format
-msgid "Redo"
-msgstr "Refazer"
-
-#: src/controls.6/TextEditor.qml:300
-#, kde-format
+#: src/controls.6/CodeEditor.qml:400 src/controls.6/SimpleTextEditor.qml:91
+#: src/controls.6/TextViewer.qml:51
 msgid "Copy"
 msgstr "Copiar"
 
-#: src/controls.6/TextEditor.qml:319
-#, kde-format
+#: src/controls.6/CodeEditor.qml:418 src/controls.6/SimpleTextEditor.qml:84
 msgid "Cut"
 msgstr "Recortar"
 
-#: src/controls.6/TextEditor.qml:337
-#, kde-format
-msgid "Paste"
-msgstr "Colar"
-
-#: src/controls.6/TextEditor.qml:355
-#, kde-format
-msgid "Select all"
-msgstr "Selecionar tudo"
-
-#: src/controls.6/TextEditor.qml:370
-#, kde-format
-msgid "Search Selected Text on Google..."
-msgstr "Pesquisar texto selecionado no Google..."
-
-#: src/controls.6/TextEditor.qml:382
-#, kde-format
-msgid "Email"
-msgstr "E-mail"
-
-#: src/controls.6/TextEditor.qml:392
-#, kde-format
-msgid "Save as Contact"
-msgstr "Salvar como contato"
-
-#: src/controls.6/TextEditor.qml:402
-#, kde-format
-msgid "Open Link"
-msgstr "Abrir link"
-
-#: src/controls.6/TextEditor.qml:417
-#, kde-format
+#: src/controls.6/CodeEditor.qml:535
 msgid "Delete"
 msgstr "Excluir"
 
-#: src/controls.6/TextEditor.qml:431
-#, kde-format
-msgid "Spelling"
-msgstr "Soletrar"
+#: src/controls.6/ColorSchemesPage.qml:80
+msgid "Editor background color."
+msgstr "Cor de fundo do editor."
 
-#: src/controls.6/TextEditor.qml:472
-#, kde-format
-msgid "No suggestions for \"%1\""
-msgstr "Sem sugestões para \"%1\""
+#: src/controls.6/ColorSchemesPage.qml:111
+msgid "Editor color scheme style."
+msgstr "Estilo do esquema de cor do editor."
 
-#: src/controls.6/TextEditor.qml:482
-#, kde-format
-msgid "Add \"%1\" to dictionary"
-msgstr "Adicionar \"%1\" ao dicionário"
+#: src/controls.6/CodeEditor.qml:489
+msgid "Email"
+msgstr "E-mail"
 
-#: src/controls.6/TextEditor.qml:510
-#, kde-format
+#: src/controls.6/CodeEditor.qml:636
 msgid "Enable Spellchecker"
 msgstr "Habilitar verificador ortográfico"
 
-#: src/controls.6/TextEditor.qml:597
-#, kde-format
-msgid "Case Sensitive"
-msgstr "Diferenciar maiúsculas de minúsculas"
+#: src/code/documenthandler.cpp:182
+msgid "File can not be saved"
+msgstr "O arquivo não pôde ser salvo"
 
-#: src/controls.6/TextEditor.qml:604
-#, kde-format
-msgid "Whole Words Only"
-msgstr "Somente palavras inteiras"
+#: src/code/documenthandler.cpp:165
+msgid "File changed externally"
+msgstr "Arquivo modificado externamente"
 
-#: src/controls.6/TextEditor.qml:614
-#, kde-format
+#: src/controls.6/CodeEditor.qml:743 src/controls.6/SimpleTextEditor.qml:158
 msgid "Find"
 msgstr "Localizar"
 
-#: src/controls.6/TextEditor.qml:645 src/controls.6/TextEditor.qml:652
-#, kde-format
+#: src/code/documenthandler.cpp:176 src/code/documenthandler.cpp:184
+#: src/controls.6/CodeEditor.qml:622
+msgid "Ignore"
+msgstr "Ignorar"
+
+#: src/controls.6/CodeEditor.qml:598
+msgid "No suggestions for \"%1\""
+msgstr "Sem sugestões para \"%1\""
+
+#: src/controls.6/CodeEditor.qml:511
+msgid "Open Link"
+msgstr "Abrir link"
+
+#: src/controls.6/CodeEditor.qml:435 src/controls.6/SimpleTextEditor.qml:98
+msgid "Paste"
+msgstr "Colar"
+
+#: src/code/documenthandler.cpp:176
+msgid "Reload"
+msgstr "Recarregar"
+
+#: src/controls.6/CodeEditor.qml:769 src/controls.6/CodeEditor.qml:773
+#: src/controls.6/CodeEditor.qml:796 src/controls.6/SimpleTextEditor.qml:183
+#: src/controls.6/SimpleTextEditor.qml:187
+#: src/controls.6/SimpleTextEditor.qml:209
 msgid "Replace"
 msgstr "Substituir"
 
-#: src/controls.6/TextEditor.qml:662
-#, kde-format
+#: src/controls.6/CodeEditor.qml:803 src/controls.6/SimpleTextEditor.qml:216
 msgid "Replace All"
 msgstr "Substituir tudo"
 
-#: src/controls.6/TextEditor.qml:923
+#: src/code/documenthandler.cpp:196
+msgid "Save"
+msgstr "Salvar"
+
+#: src/controls.6/CodeEditor.qml:500
+msgid "Save as Contact"
+msgstr "Salvar como contato"
+
+#: src/controls.6/CodeEditor.qml:476
+msgid "Search Selected Text on Google..."
+msgstr "Pesquisar texto selecionado no Google..."
+
+#: src/controls.6/CodeEditor.qml:452 src/controls.6/SimpleTextEditor.qml:107
+#: src/controls.6/TextViewer.qml:58
+msgid "Select all"
+msgstr "Selecionar tudo"
+
+#: src/controls.6/CodeEditor.qml:560
+msgid "Spelling"
+msgstr "Soletrar"
+
+#: src/code/moduleinfo.cpp:18
+msgid "Text editor controls."
+msgstr "Controles do editor de texto."
+
+#: src/controls.6/ColorSchemesPage.qml:110
+msgid "Theme"
+msgstr "Tema"
+
+#: src/code/documenthandler.cpp:190
+msgid ""
+"This file does not longer exist in your local storage, however you can save "
+"it again"
+msgstr ""
+"Este arquivo não existe mais no seu armazenamento local, mas você pode "
+"salvá-lo novamente"
+
+#: src/controls.6/CodeEditor.qml:727 src/controls.6/SimpleTextEditor.qml:142
+msgid "Whole Words Only"
+msgstr "Somente palavras inteiras"
+
+#: src/code/documenthandler.cpp:165
+msgid "You can reload the file or save your changes now"
+msgstr "Você pode recarregar o arquivo ou salvar as alterações agora"
+
+#: src/code/documenthandler.cpp:190
+msgid "Your file was removed"
+msgstr "Seu arquivo foi removido"
+
 #, kde-format
-msgid "Body"
-msgstr "Conteúdo"
+#~ msgid "Undo"
+#~ msgstr "Desfazer"
+
+#, kde-format
+#~ msgid "Redo"
+#~ msgstr "Refazer"
