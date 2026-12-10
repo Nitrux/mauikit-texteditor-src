@@ -20,7 +20,7 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["20346e6a38a0508eb7a1d9e42444b4210dabf118da1b7ff8c8facc1efd85443e",
-# "contextual:41e6261a8c1554cf615e0f2537f25b2cb49801e8bcc2ad2c7097904e529a3c31"]]
+# "contextual:eec99a4a145eb6cfad0aeff0b9e60f141492a4ef0822e7f5431cb80f23a219c5"]]
 #: src/controls.6/CodeEditor.qml:608
 msgid "Add \"%1\" to dictionary"
 msgstr "„%1“ in das Wörterbuch hinzufügen"
@@ -48,7 +48,7 @@ msgstr "Groß-/Kleinschreibung beachten"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a952c8f76f58ad58fe3811b4c66821ed8975886b35cc0908a8d21f5c8325068a",
-# "contextual:5f79934a78dba08013c1c6d9ce36cd2067afe6e0aa64e78db5360bf06322f57a"]]
+# "contextual:402d44b1774cce637ba8fb29d16668d201395dfcdabb82d4c7a7ed6304b194bc"]]
 #: src/controls.6/ColorSchemesPage.qml:79
 msgid "Color"
 msgstr "Farbe"
@@ -56,7 +56,7 @@ msgstr "Farbe"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["306bc318a3ab6ea98d27dd7d95969d5ac9cc4c775157eb795b5d9517aa99aa4b",
-# "contextual:d8a090be357f57a572a4f4bf0d1f044926e11f52dcd959c819fd95d4a001f663"]]
+# "contextual:3df711b2bd4e749656a85544003a26224cb7dc74d757ef6af45e06955d3ddc3a"]]
 #: src/controls.6/ColorSchemesPage.qml:53
 #: src/controls.6/ColorSchemesPage.qml:74
 msgid "Colors"
@@ -65,7 +65,7 @@ msgstr "Farben"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ac6e0d69261012ba5731100fc7dce0e5af3f2c66b2ec1029d18cbe31ee820085",
-# "contextual:907fcbe652842a7bcef4c72ae9b09c89e013f39998df26a8a05adf197cb79ea0"]]
+# "contextual:4cba7841420e91b8c6aa04c6787284e808be856549d5473ae5a5242b7a8124a5"]]
 #: src/controls.6/ColorSchemesPage.qml:75
 msgid ""
 "Configure the style of the syntax highlighting. This configuration in not "
@@ -77,7 +77,7 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["472050b730a60f23e264f09fcbb2fd33e1673fac4f2b68669d6f345b53de7650",
-# "contextual:69046433c94f9b2ecafbebfe6900c14dbdf367aed24b5832fef282d8f2493164"]]
+# "contextual:cbe787ae0fefd4a6e111215ecaca8ca23c777ca867b2cfb59b429906d4749d13"]]
 #: src/controls.6/CodeEditor.qml:400 src/controls.6/SimpleTextEditor.qml:91
 #: src/controls.6/TextViewer.qml:51
 msgid "Copy"
@@ -85,51 +85,51 @@ msgstr "Kopieren"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["3166f6b1f391fed03705b2281b08fdfd00eaf6dfe111ff3948f56abc4b70dae6",
-# "contextual:39630b917d66bb75f6accf922245508a420ae4fbf656acdef88c469fc61b75ba"]]
+# [["14ec65f4807c2d167e4aa45d0b97637e197253fe4fadb9db9b0ba591bcb33f66",
+# "contextual:05ad3c3fc39acc1134655f02f2044b99c7af67a1cd8c9bde47a190717eaf2f19"]]
 #: src/controls.6/CodeEditor.qml:418 src/controls.6/SimpleTextEditor.qml:84
 msgid "Cut"
-msgstr "Ausklippen"
+msgstr "Schneiden"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6c2d352161df580922a184a99f8f0900612154aaa4c8f7fd03df2fbec0e24f06",
-# "contextual:dffd8c5bf770226e99ce6cddd08cfd245bb749ba56b482e04c0f90114434e6d8"]]
+# "contextual:aa131e7ebaf3154eaa79fe1d1756e550bdf3c16defc4b928c66ee1321de32745"]]
 #: src/controls.6/CodeEditor.qml:535
 msgid "Delete"
 msgstr "Löschen"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["746bd5ed719ba459564a0b3208b236b25f11f78fac68f3be371727a3f5c1b8d4",
-# "contextual:b6b194fab1ec2eb63fd90da8da258eb54a349969ced352d6a9ffe9f9205ec753"]]
+# [["de27d8ef47e46d6f70d0af84f171162bcd8235be4ddfac14b5cf52b3f58ad9ee",
+# "contextual:f67837b89300f072c05ecc7157c197bf47e323244a59d49b7ce32f9f16a1fa96"]]
 #: src/controls.6/ColorSchemesPage.qml:80
 msgid "Editor background color."
-msgstr "Hintergrundfarbe des Editors"
+msgstr "Hintergrundfarbe des Editors."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["635a8152986605eadba42457b893108b719fa16642e2021ae60a4a4097ad1d20",
-# "contextual:675672275bcdb60bd431cd806a6ed10717a6bbdf88178f17606371df776ddd4f"]]
+# [["80359bfeb9a53f66055069329720de3cdf2be529e8c79700baae3eeb955e1244",
+# "contextual:8aa9fbd04a7739e5c751848b4b39cf0c57e645c90411babb46556a8c9270002c"]]
 #: src/controls.6/ColorSchemesPage.qml:111
 msgid "Editor color scheme style."
-msgstr "Stil der Farbschemata des Editors"
+msgstr "Editorfarbschema-Style."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["173ba2242bdf55ef3a8e76f69565f4bfa1f9c03060b10de19e3e3d60dc79c153",
-# "contextual:f45031d8fd1fd88a52bc55d032d282edbb0aa482aeb493c9c4d5836c553cfdff"]]
+# [["2fae6fb30b0d0077f771923d6d037d8e43c45e6078e2b3c31637a489c029cee5",
+# "contextual:17f9343c638816fbf7ebe9f397eab9c089b32d8f413a81e1c6d61ffec4b1c3c8"]]
 #: src/controls.6/CodeEditor.qml:489
 msgid "Email"
-msgstr "E-Mail senden"
+msgstr "E-Mail"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["29cc04a3b0101e4ed5f323b23be5c5719e1b4a431c890eb0daec064053cc22ad",
-# "contextual:fef182045db4dc54f0445632b2ffd42a9423d472e155b06b615d241c45a9b6bd"]]
+# [["0842fc273f740ea3f34a42e6302e2766404c62fdc191522521429d8e57514735",
+# "contextual:1d17356fdbb1f788ffd6b48c044a225fd1a3e1faa94872ea855988bfe7292790"]]
 #: src/controls.6/CodeEditor.qml:636
 msgid "Enable Spellchecker"
-msgstr "Rechtschreibprüfung aktivieren"
+msgstr "Aktivieren Sie den Rechtschreibprüfer"
 
 #: src/code/documenthandler.cpp:182
 msgid "File can not be saved"
@@ -150,16 +150,16 @@ msgstr "Ignorieren"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["5576fbf5e95534aaa6f13febf60d13b6130b05a3168907e600b1b558a1830784",
-# "contextual:e7dfa21c70a59ba51b64dc3bbbb7684ad4cfeb41ed8de8f667f725c06a84f942"]]
+# [["f6f44910aec5ab01694af0b9870fd9ffdcc7cd7dfd9d6f9da755be9ecd2fcd31",
+# "contextual:1e0263abec2680ff9ae4d0b80d8789b81d80ec1820898ed1c853752c5e38058b"]]
 #: src/controls.6/CodeEditor.qml:598
 msgid "No suggestions for \"%1\""
-msgstr "Für „%1“ gibt es keine Vorschläge"
+msgstr "Es gibt keine Vorschläge für „%1“."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["eabbae28a639f6822157941f7ea47a2040351413a480b630ca782f1edf61bc56",
-# "contextual:1c5269c27bef572248b06ad2b8f884b214091f207bbccaec883fcc11d315291d"]]
+# "contextual:948f1a0f8d7dd800dbdad230e1b42950a8396fa38a78643c148cd223c9b33b6a"]]
 #: src/controls.6/CodeEditor.qml:511
 msgid "Open Link"
 msgstr "Link öffnen"
@@ -167,7 +167,7 @@ msgstr "Link öffnen"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["96a07506f7d18f05b95497e0f3f02b3c1f9baa733baef41165c04e290baa7d58",
-# "contextual:d07e7803194b308c72c20117c19fb7b2bf946b94e755e5606fbfbad2cdda3c21"]]
+# "contextual:fb1f5e2a232a7a9cd9c412a40471d2479bbfdde2c3975189f9b1966419fd7445"]]
 #: src/controls.6/CodeEditor.qml:435 src/controls.6/SimpleTextEditor.qml:98
 msgid "Paste"
 msgstr "Einfügen"
@@ -194,7 +194,7 @@ msgstr "Speichern"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["780029c0b4c1c9083bf85c0c370ae43e795c35220c43cc31a3628dd3c283af9c",
-# "contextual:d58fbdd9d095d3196f16f505574d0b24930d0062a9e50db4bb2f91f22e5cbf16"]]
+# "contextual:6ec413495814116624e071601bae0cb7e2dcfa90bc45b559efb758a7200400ff"]]
 #: src/controls.6/CodeEditor.qml:500
 msgid "Save as Contact"
 msgstr "Als Kontakt speichern"
@@ -206,7 +206,7 @@ msgstr "Mit ausgewähltem Text eine Google-Suche starten ..."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["051da525afd3f2b95262854c7b5313dda9ca70dda77de49e428580f272d34764",
-# "contextual:066974bbf6cdffa18ffa4fa7f5e100329c831b409da6b3787231ab5a54cc1055"]]
+# "contextual:f3681d189213bb100742b5b9a6b17cded236fbdeddbc1e76c311d6bff124330a"]]
 #: src/controls.6/CodeEditor.qml:452 src/controls.6/SimpleTextEditor.qml:107
 #: src/controls.6/TextViewer.qml:58
 msgid "Select all"
@@ -219,7 +219,7 @@ msgstr "Rechtschreibung"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["553fd7fb25a9a69768d272817e9840eea32972e452795226058bfa850678562b",
-# "contextual:39e337ebb9a1c6f22aa0d8436cefd9fc9434967bc7197b5f46c4ec94ac9a8377"]]
+# "contextual:12e85c12b77de617307640b2c7c06de0cb035923d6e4e1240e362c9118318c09"]]
 #: src/code/moduleinfo.cpp:18
 msgid "Text editor controls."
 msgstr "Textbearbeitungssteuerelemente."
@@ -227,22 +227,22 @@ msgstr "Textbearbeitungssteuerelemente."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["91e1f3ff65df78f155d9675e9a2073d3421738437cff5e53e5b7642d55adf482",
-# "contextual:f7c5736b8fcb3c88ef2423119a7caff073a6e58b72cf9a5a032dcb740fe584bc"]]
+# "contextual:b6be2b1405e2d41952f24ca5e69b983d593bb6672a8b56a89c73733a44214496"]]
 #: src/controls.6/ColorSchemesPage.qml:110
 msgid "Theme"
 msgstr "Thema"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["ec9d78440aea7c83753209fadd3b1f6ace764d806503f9492b75cfeb3cde987e",
-# "contextual:cf642987058e94446a29ade94abf1f36a904ee236bacf50d6feaf99e49ef8afb"]]
+# [["a84670374359bd21d13fc7887b194eb259a327bb31645e19dce7f9d5bfa0dbe8",
+# "contextual:22fb3a0ef82aeb1beac01bc386225b573f53db95287ba6d0182ba0fe40f313c0"]]
 #: src/code/documenthandler.cpp:190
 msgid ""
 "This file does not longer exist in your local storage, however you can save "
 "it again"
 msgstr ""
-"Dieses Datei existiert nicht mehr in Ihrer lokalen Speicherung, aber Sie "
-"können es erneut speichern."
+"Dieses Datei existiert nicht mehr in Ihrer lokalen Speicherung, Sie können "
+"es jedoch erneut speichern."
 
 #: src/controls.6/CodeEditor.qml:727 src/controls.6/SimpleTextEditor.qml:142
 msgid "Whole Words Only"

@@ -30,7 +30,7 @@ msgstr "Volver a cargar automáticamente"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["397abbda03404b50f6721b5250499b12e5f787c60e0642357cf1c5b232074a90",
-# "contextual:23f54fa73304c85f36f716766e546e846bf8c90caa4b2b5c61fe9f983d2e0402"]]
+# "contextual:1128b78a5c44699062377218301df8da4ea2bdd3038bae447631d685762c0fe2"]]
 #: src/controls.6/CodeEditor.qml:1237 src/controls.6/SimpleTextEditor.qml:340
 msgid "Body"
 msgstr "Cuerpo"
@@ -50,7 +50,7 @@ msgstr "Distinguir mayúsculas"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6b73191a0a4b67420e61d51c9f207c35277eaf18fbbf5beb52a320a23fe09653",
-# "contextual:c7b1091e729f1bd7bfcadbd07fe1a8d0a9669412ffab353be590424338d470f2"]]
+# "contextual:ec1572b2bba1946575d155ff708a8bf77794784579c013d4cd33b7f8a40c7a46"]]
 #: src/controls.6/ColorSchemesPage.qml:79
 msgid "Color"
 msgstr "Color"
@@ -58,7 +58,7 @@ msgstr "Color"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a2e3a4ca3d51f8904a7ba3f33ba3a21cd38274c5a7c3d76ddefb229626bb7fb0",
-# "contextual:3abb10c0adc49446e863814579df4c4fb4e1cbb04ce269c83070b8f466fd2bd3"]]
+# "contextual:2e4f626e614ac46b2d51bc30e79a2824abc2337915f39ba9fca20ba55018e08a"]]
 #: src/controls.6/ColorSchemesPage.qml:53
 #: src/controls.6/ColorSchemesPage.qml:74
 msgid "Colors"
@@ -96,7 +96,7 @@ msgstr "Estilo del esquema de color del editor."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ec64dc30a483cdcfaf24992c5aaec20a4ae391af91ada725f886fc3270b669ac",
-# "contextual:627d1c324b4bf8a27fba04dd0c7df34c984dd7d367a32543c1368e83a557f380"]]
+# "contextual:90dadebc937cb34d5fe67afc5bbd124b59f3c959e875e3094a90811e05975869"]]
 #: src/controls.6/CodeEditor.qml:489
 msgid "Email"
 msgstr "Correo electrónico"
@@ -152,7 +152,7 @@ msgstr "Sustituir todo"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["13e51a210f45ed1b09bd6dfc2f64b834b06ed81424464750ca47a9eceb7da7ea",
-# "contextual:b8bda9addf56d639e48fb53010d4e130837711c80247706133367f9de9264879"]]
+# "contextual:02ac4a09eda0f93fb7a2f9db5a378da5a93fce6944962afd519ac5cdafe2ad77"]]
 #: src/code/documenthandler.cpp:196
 msgid "Save"
 msgstr "Guardar"
@@ -180,11 +180,11 @@ msgstr "Controles del editor de texto."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e9bcb618d5091f96a25916f9c0c85fdd562c1198a1c220ee153112f4a01fc391",
-# "contextual:da21c7ebd60bbf88c201d446c822511873e410abecfce7f15789d2cc2a2a22f4"]]
+# [["d5df3708bc688543b1a2bb9f4c78b164b99d5e484d7caebd4a901578aa2b378f",
+# "contextual:71eb7f45dab1d28d7d32d2290ec6d6af9ae62cb7a900fc9fc727fa7fa5ff1139"]]
 #: src/controls.6/ColorSchemesPage.qml:110
 msgid "Theme"
-msgstr "Estilo de esquema de colores"
+msgstr "Tema"
 
 #: src/code/documenthandler.cpp:190
 msgid ""
