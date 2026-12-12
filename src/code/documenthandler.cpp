@@ -215,7 +215,10 @@ DocumentHandler::DocumentHandler(QObject *parent)
         m_loader->moveToThread(&m_worker);
         connect(&m_worker, &QThread::finished, m_loader, &QObject::deleteLater);
         connect(this, &DocumentHandler::loadFile, m_loader, &FileLoader::loadFile);
-        connect(m_loader, &FileLoader::fileReady, [this](QString array, QUrl url) {
+        connect(m_loader, &FileLoader::fileReady, this, [this](QString array, QUrl url) {
+            if (url != m_fileUrl)
+                return;
+
             this->setText(array);
 
             if (this->textDocument()) {
@@ -228,7 +231,7 @@ DocumentHandler::DocumentHandler(QObject *parent)
             Q_EMIT this->loaded(url);
 
             reset();
-        });
+        }, Qt::QueuedConnection);
         m_worker.start();
     }
     // end file loader thread implementation
