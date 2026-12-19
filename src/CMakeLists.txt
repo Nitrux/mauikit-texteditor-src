@@ -67,6 +67,7 @@ target_link_libraries(MauiKitTextEditor${MAUI_MAJOR_VERSION}
 target_link_libraries(MauiKitTextEditor${MAUI_MAJOR_VERSION}plugin
     PRIVATE
     Qt${QT_MAJOR_VERSION}::Core
+    Qt${QT_MAJOR_VERSION}::Concurrent
     Qt${QT_MAJOR_VERSION}::Quick
     Qt${QT_MAJOR_VERSION}::Qml
     KF${KF_MAJOR_VERSION}::SyntaxHighlighting

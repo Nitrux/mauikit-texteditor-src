@@ -55,7 +55,8 @@
 #include <QFont>
 #include <QObject>
 #include <QTextCursor>
-#include <QThread>
+#include <atomic>
+#include <memory>
 #include <QTimer>
 #include <QUrl>
 #include <QQuickTextDocument>
@@ -589,7 +590,11 @@ private:
 
     QUrl m_fileUrl;
 
-    QThread m_worker;
+    void startPendingLoad();
+    std::shared_ptr<std::atomic_bool> m_loadCancelled;
+    QUrl m_pendingLoadUrl;
+    bool m_loadRunning = false;
+    bool m_loadPending = false;
     QString m_text;
 
     bool m_autoReload = false;

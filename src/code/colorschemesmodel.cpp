@@ -22,9 +22,9 @@ void ColorSchemesModel::setList()
     
     beginResetModel();
     
-    auto repository = new KSyntaxHighlighting::Repository();
-    
-    m_list = repository->themes();
+    if (!m_repository)
+        m_repository = std::make_unique<KSyntaxHighlighting::Repository>();
+    m_list = m_repository->themes();
     
     endResetModel();
 }

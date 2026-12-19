@@ -55,6 +55,8 @@
 #include <QAbstractTextDocumentLayout>
 #include <QDebug>
 #include <QFile>
+#include <QFutureWatcher>
+#include <QtConcurrent>
 #include <QFileInfo>
 #include <QFileSelector>
 #include <QFileSystemWatcher>
@@ -155,7 +157,7 @@ void FileLoader::loadFile(const QUrl &url)
         if (file.open(QFile::ReadOnly))
         {
             const auto array = file.readAll();
-            Q_EMIT this->fileReady(QString::fromStdString(array.toStdString()), url);
+            Q_EMIT this->fileReady(QString::fromUtf8(array), url);
         }
     }
 }
@@ -209,32 +211,13 @@ DocumentHandler::DocumentHandler(QObject *parent)
 {
     ++m_instanceCount;
 
-    // start file loader thread implementation
-    {
-        FileLoader *m_loader = new FileLoader;
-        m_loader->moveToThread(&m_worker);
-        connect(&m_worker, &QThread::finished, m_loader, &QObject::deleteLater);
-        connect(this, &DocumentHandler::loadFile, m_loader, &FileLoader::loadFile);
-        connect(m_loader, &FileLoader::fileReady, this, [this](QString array, QUrl url) {
-            if (url != m_fileUrl)
-                return;
-
-            this->setText(array);
-
-            if (this->textDocument()) {
-                this->textDocument()->setModified(false);
-
-                this->isRich = Qt::mightBeRichText(this->text());
-                Q_EMIT this->isRichChanged();
-            }
-
-            Q_EMIT this->loaded(url);
-
-            reset();
-        }, Qt::QueuedConnection);
-        m_worker.start();
-    }
-    // end file loader thread implementation
+    connect(this, &DocumentHandler::loadFile, this, [this](const QUrl &url) {
+        if (m_loadCancelled)
+            m_loadCancelled->store(true);
+        m_pendingLoadUrl = url;
+        m_loadPending = true;
+        startPendingLoad();
+    });
 
     connect(&m_autoSaveTimer, &QTimer::timeout, [this]() {
         if (m_autoSave && getModified() && !m_fileUrl.isEmpty()) {
@@ -279,8 +262,8 @@ DocumentHandler::DocumentHandler(QObject *parent)
 
 DocumentHandler::~DocumentHandler()
 {
-    this->m_worker.quit();
-    this->m_worker.wait();
+    if (m_loadCancelled)
+        m_loadCancelled->store(true);
 
     --DocumentHandler::m_instanceCount;
 
@@ -288,6 +271,52 @@ DocumentHandler::~DocumentHandler()
         delete DocumentHandler::m_repository;
         DocumentHandler::m_repository = nullptr;
     }
+}
+
+void DocumentHandler::startPendingLoad()
+{
+    if (m_loadRunning || !m_loadPending)
+        return;
+    const QUrl url = m_pendingLoadUrl;
+    m_loadPending = false;
+    m_loadRunning = true;
+    auto cancelled = std::make_shared<std::atomic_bool>(false);
+    m_loadCancelled = cancelled;
+    auto *watcher = new QFutureWatcher<QString>(this);
+    connect(watcher, &QFutureWatcher<QString>::finished, this, [this, watcher, cancelled, url]() {
+        const QString text = watcher->result();
+        watcher->deleteLater();
+        m_loadRunning = false;
+        if (!cancelled->load() && url == m_fileUrl && !text.isNull())
+        {
+            setText(text);
+            if (textDocument())
+            {
+                textDocument()->setModified(false);
+                isRich = Qt::mightBeRichText(this->text());
+                Q_EMIT isRichChanged();
+            }
+            Q_EMIT loaded(url);
+            reset();
+        }
+        startPendingLoad();
+    });
+    watcher->setFuture(QtConcurrent::run([url, cancelled]() -> QString {
+        QFile file(url.toLocalFile());
+        if (!file.open(QIODevice::ReadOnly))
+            return {};
+        QByteArray data;
+        while (!file.atEnd())
+        {
+            if (cancelled->load())
+                return {};
+            const auto chunk = file.read(64 * 1024);
+            if (file.error() != QFileDevice::NoError)
+                return {};
+            data += chunk;
+        }
+        return data.isEmpty() ? QStringLiteral("") : QString::fromUtf8(data);
+    }));
 }
 
 void DocumentHandler::setText(const QString &text)

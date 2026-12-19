@@ -1,5 +1,6 @@
 #pragma once
 #include <QObject>
+#include <memory>
 #include <QAbstractListModel>
 #include <QtQmlIntegration/qqmlintegration.h>
 #include <QtQml>
@@ -44,6 +45,7 @@ public:
     void componentComplete() override final;
 
 private:
+    std::unique_ptr<KSyntaxHighlighting::Repository> m_repository;
     QVector<KSyntaxHighlighting::Theme>  m_list;
     void setList();
 
